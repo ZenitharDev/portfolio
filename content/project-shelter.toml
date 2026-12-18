@@ -6,7 +6,7 @@ portada = "UE_thumbnail.webp"
 resumen = """
 Comprehensive showcase of modular systems including AI behavior trees, data-driven dialogue, save/load functionality, inventory management, and weapon mechanics built with Blueprints.
 """
-tags = ["Blueprints", "Systems"]
+tags = ["Blueprints", "Systems", "Prototypes"]
 orden = 2
 compacto = true
 indice = true

@@ -91,6 +91,40 @@ usa las mismas reglas con medidas algo más ajustadas.
 
 ---
 
+## Editar con el backoffice
+
+La forma cómoda de editar proyectos: un formulario con vista previa en vivo
+que escribe los mismos `content/*.toml`, corre `build.py` y publica.
+
+**Abrirlo:** doble clic en `_backoffice/backoffice.bat`. Se abre el navegador
+en `http://127.0.0.1:5173/admin`. Para apagarlo, cerrá la ventana negra.
+
+La primera vez, instalá las dependencias:
+
+```bash
+python -m pip install -r _backoffice/requirements.txt
+```
+
+Qué hace:
+
+- **Proyectos:** crear, duplicar, borrar y arrastrar para cambiar el orden de
+  la home.
+- **Editor:** todos los campos de la plantilla, por bloques. Los botones **B**
+  y **Acento** escriben las marcas `**…**` y `*…*`.
+- **Secciones:** lista de puntos reordenable, e imágenes y videos en galería o
+  carousel. Las imágenes se arrastran y se pasan solas a WebP; los videos se
+  agregan pegando el link de YouTube.
+- **Guardar y construir** (Ctrl+S): guarda el `.toml` y corre `build.py`. Si
+  el build falla o avisa algo, lo muestra arriba.
+- **Publicar:** muestra los archivos cambiados, hace el commit y el push.
+
+Los `.toml` se siguen pudiendo editar a mano: el backoffice solo toca los
+campos que cambiaste y conserva los comentarios. `_backoffice/` empieza con
+guion bajo, así que GitHub Pages no la publica. El diseño completo está en
+`_backoffice/DISENO.md`.
+
+---
+
 ## Agregar un proyecto nuevo
 
 Son tres pasos.

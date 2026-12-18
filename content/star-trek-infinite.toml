@@ -6,7 +6,7 @@ portada = "STI_img1.webp"
 resumen = """
 Contributed to the development of systemic mechanics and narrative implementation to materialize the vast Star Trek lore into a Grand Strategy experience.
 """
-tags = ["Systems", "Narrative"]
+tags = ["Systems", "Narrative", "Content Design"]
 orden = 1
 css_extra = ["star-trek"]
 

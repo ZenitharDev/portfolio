@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio · backoffice</title>
+    <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="/admin/static/app.css">
+</head>
+<body>
+    <header class="bar">
+        <i class="fas fa-table-columns marca" aria-hidden="true"></i>
+        <span class="bar-nombre">Portfolio</span>
+        <span class="tenue">backoffice local</span>
+        <span id="estado" class="estado" title=""></span>
+        <a class="btn" href="/" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>Ver sitio</a>
+        <button class="btn primario" id="btn-publicar" type="button"><i class="fas fa-cloud-arrow-up" aria-hidden="true"></i>Publicar</button>
+    </header>
+
+    <div id="log" class="log" hidden></div>
+
+    <div class="cols" id="cols">
+        <aside id="side" class="side"></aside>
+        <main id="main" class="main"></main>
+        <section class="previa" aria-label="Vista previa">
+            <div class="previa-cab">
+                <span class="previa-titulo">Vista previa</span>
+                <span class="tenue chico" id="previa-donde"></span>
+                <span class="seg" role="group" aria-label="Tamaño de la vista previa">
+                    <button type="button" data-previa="escritorio" title="Escritorio"><i class="fas fa-desktop" aria-hidden="true"></i></button>
+                    <button type="button" data-previa="celular" title="Celular"><i class="fas fa-mobile-screen" aria-hidden="true"></i></button>
+                </span>
+            </div>
+            <div class="previa-marco" id="marco">
+                <iframe id="frame" title="Vista previa de la página"></iframe>
+                <div class="previa-vacia" id="previa-vacia" hidden></div>
+            </div>
+            <div class="previa-pie tenue chico" id="previa-pie"></div>
+        </section>
+    </div>
+
+    <div id="modal" class="modal-fondo" hidden></div>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+    <script src="/admin/static/app.js"></script>
+</body>
+</html>
