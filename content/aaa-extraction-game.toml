@@ -15,14 +15,14 @@
 
 # --- Cómo aparece en la home y al compartir el link -----------
 
-titulo    = "AAA Unnanounced Extraction Game"
+titulo    = "AAA Unannounced Extraction Game"
 categoria = "Extraction • AAA"      # la etiqueta chica arriba de la tarjeta
 portada   = "aaa-extraction-city.webp"   # imagen de ambiente, no es del juego
 tags      = ["Game Design", "Content Design"]
 orden     = 1                        # 1 = primero en la home
 
 resumen = """
-Designed and implemented core content for a key gameplay pillar, seamlessly adapting a globally recognized IP into a high-stakes extraction shooter experience.
+Designed and implemented core content for a key gameplay pillar of an unannounced AAA extraction game: its hub, the characters who live there and the missions that send players back out.
 """
 
 
@@ -32,10 +32,10 @@ Designed and implemented core content for a key gameplay pillar, seamlessly adap
 tag         = "AAA | Unreal Engine 5"        # la etiqueta arriba del título
 titulo      = "AAA Extraction Game"
 descripcion = """
-Designed and implemented core content for a key gameplay pillar, seamlessly adapting a globally recognized IP into a high-stakes extraction shooter experience.
+Designed and implemented core content for a key gameplay pillar of an unannounced AAA extraction game: its hub, the characters who live there and the missions that send players back out.
 """
 imagen  = "aaa-extraction-city.webp"
-alt     = "Una ciudad arrasada bajo un cielo de polvo naranja, con autos quemados en la calle y un helicoptero a lo lejos"
+alt     = "A ruined city under an orange, dust-filled sky, with burnt-out cars on the street and a helicopter in the distance"
 caption = "Mood reference, not in-game footage"
 
 
@@ -54,11 +54,11 @@ texto  = "Saber Latam, formerly Nimble Giant Entertainment."
 
 [[panel.item]]
 fuerte = "Role"
-texto  = "Game Designer, focused on narrative and content."
+texto  = "Content Designer, focused on narrative and missions."
 
 [[panel.item]]
 fuerte = "Scope"
-texto  = "Hub cast and their Modules, branching conversations, ambient barks and mission content."
+texto  = "Hub characters and progression, branching conversations, ambient barks and missions."
 
 [[panel.item]]
 fuerte = "Engine"
@@ -77,97 +77,75 @@ solve and how it was built, with no screenshots and the game left unnamed.
 
 
 # --- Las secciones de la página ------------------------------
+#  El juego no salio: los recuadros de la derecha cuentan la intencion
+#  de diseño, no resultados con jugadores.
 
 [[seccion]]
-titulo = "Working with a globally  recognized IP"
-intro = """
-Working with a *globally recognized IP* meant constantly balancing deep respect for established lore with the need for engaging mechanics.
-Every piece of designed content had to feel authentic to the universe while perfectly serving the high-stakes loops of an extraction shooter.
-It was a rigorous but deeply rewarding process of translating iconic elements into a seamless AAA player experience.
-"""
-
-columna_titulo = "What I did"
-lista = [
-    "Wrote and implemented branching conversations, reactive barks, and dynamic dialogue systems.",
-    "Designed narrative-driven missions that organically integrated the IP's rich lore into the player's progression.",
-]
-
-impacto_titulo = "Impact on Gameplay"
-impacto_texto = """
-Transformed the *central HUB into a living, breathing space* that grounded the high-tension extraction gameplay.
-By giving *each NPC a distinct voice and meaningful arcs*, player downtime became a highly immersive experience that deepened their connection to the recognized universe and provided compelling context for their missions.
-"""
-
-
-[[seccion]]
-titulo = "A cast that had to hold up on the tenth visit"
+titulo = "A cast that holds up on the tenth visit"
 intro = """
 The hub is where players land between runs, so the same faces come back over and
-over. The risk was obvious: a room full of *vending machines with names*. Each NPC
-needed a reason to exist beyond the service they provide.
+over. The risk was a room full of *vending machines with names*: each NPC needed
+a reason to exist beyond the service they provide.
 """
 
-columna_titulo = "How I approached the cast"
+columna_titulo = "How I approached it"
 lista = [
-    "Started from the character backgrounds I was handed and used them as a sandbox. The foundations were fixed; the voice, the priorities, what each one wants and what they never say out loud were mine to build.",
-    "Kept them readable at a glance through distinct speech patterns, distinct attitudes toward the player, and distinct stakes in what is happening outside the hub.",
-    "Spread the lore across the cast instead of concentrating it, so no single conversation had to carry the whole setting on its back.",
-    "Wrote for repetition, not for the first impression: content that still lands when the player has heard the neighbouring lines a dozen times.",
+    "Started from the character backgrounds I was given. The foundations were fixed; the voice, the priorities and what each character never says out loud were mine to build.",
+    "Gave each NPC a distinct speech pattern, attitude toward the player and stake in what happens outside the hub.",
+    "Spread the lore across the cast, so no single conversation had to carry the whole setting.",
+    "Wrote for repetition, not for the first impression.",
 ]
 
-impacto_titulo = "Why it mattered"
+impacto_titulo = "Design goal"
 impacto_texto = """
-Players started recognizing NPCs by *voice and attitude* rather than by the icon
-over their head. The hub stopped reading as a loadout screen with decoration and
-started reading as a place, which is what makes the tension of leaving it work.
+Players should recognize an NPC by *voice and attitude* before they read the icon
+over their head. The hub has to feel like a place, because that is what gives
+leaving it any tension.
 """
 
 
 [[seccion]]
-titulo = "Conversations, barks and the tone in between"
+titulo = "Conversations and barks"
 intro = """
-These are three very different registers and they fail in different ways. A
-branching conversation carries *intent*; a bark carries *mood* and has to survive
-being heard fifty times. Most of the craft was in matching the register to the
-moment.
+These two registers fail in different ways. A branching conversation carries
+*intent*; a bark carries *mood* and has to survive being heard fifty times.
 """
 
-columna_titulo = "What the content covers"
+columna_titulo = "What I made"
 lista = [
-    "Branching conversations with reactive states, so what an NPC says depends on where the player is in their progression.",
-    "Ambient barks tied to hub state, reacting to mission progress and to what the player just did.",
-    "A line-level pass on length and rhythm: hub dialogue competes with a player who wants to get back into a run, so anything that could be cut was cut.",
-    "Authoring inside the dialogue system itself, conditions included, so writing a line and wiring it up were the same task rather than two handoffs.",
+    "Branching conversations with reactive states, so what an NPC says depends on the player's progress.",
+    "Ambient barks that react to mission progress and to what the player just did.",
+    "A line-by-line pass on length and rhythm. Hub dialogue competes with a player who wants to get back into a run, so anything that could be cut was cut.",
+    "Implementation inside the dialogue system, conditions included: I wrote the lines and wired them up myself.",
 ]
 
-impacto_titulo = "Impact on Gameplay"
+impacto_titulo = "Design goal"
 impacto_texto = """
-The hub gained *texture without gaining friction*. Players who wanted to read got
-depth; players who wanted to gear up and leave were never held hostage by it.
+Add *texture without friction*: depth for players who want to read, and no
+waiting for players who only want to gear up and leave.
 """
 
 
 [[seccion]]
-titulo = "Modules: progression you can walk through"
+titulo = "Progression you can see and hear"
 intro = """
-The hub was built out of *Modules*: a cluster of NPCs and the space they occupy,
-upgraded over the course of the game. A medic and the Medbay around them are the
-same design problem, so I designed both arcs together: the narrative one and the
-visual one.
+The hub changes as the player invests in it. A character and the space around
+them are the same design problem, so I designed *both arcs together*: the
+narrative one and the visual one.
 """
 
-columna_titulo = "What designing a Module involved"
+columna_titulo = "How I approached it"
 lista = [
-    "Mapped each Module's narrative arc across its upgrade tiers: what the NPC wants when the player first meets them, what changes once they have been backed, and what that opens up in their dialogue.",
-    "Tied that arc to the visual progression of the space, so a Medbay that has been invested in reads as one before anybody says a word about it.",
-    "Kept every tier coherent on its own, since plenty of players stop halfway: each step had to look and sound like a finished state, not an unfinished one.",
-    "Worked with environment and systems so that the fiction of a tier, its cost and what it actually gives back all pointed at the same thing.",
+    "Mapped a narrative arc across each upgrade tier: what the character wants at first, what changes once the player backs them, and what that opens up in dialogue.",
+    "Tied that arc to the look of the space, so an upgrade is visible before anybody mentions it.",
+    "Made every tier coherent on its own. Plenty of players stop halfway, so no step could look unfinished.",
+    "Worked with environment and systems so the fiction, the cost and the reward of each tier pointed at the same thing.",
 ]
 
-impacto_titulo = "Why it mattered"
+impacto_titulo = "Design goal"
 impacto_texto = """
-Progression stopped being a number on a screen. Upgrading a Module *changed what the player saw and what they heard*, so the hub ended up carrying a visible record
-of everything they had chosen to invest in.
+Progression should be more than a number on a screen. The hub works as a *visible
+record* of what the player chose to invest in.
 """
 
 
@@ -175,20 +153,19 @@ of everything they had chosen to invest in.
 titulo = "From the hub to the run"
 intro = """
 The hardest part was not writing the hub. It was making the hub *lead somewhere*.
-A mission had to start as a conversation and end as a reason to walk back in.
+A mission had to start as a conversation and end as a reason to go back out.
 """
 
 columna_titulo = "Connecting both halves"
 lista = [
-    "Built missions that begin with an NPC's problem and resolve inside the extraction loop, so the narrative framing and the moment-to-moment gameplay push in the same direction.",
-    "Used mission state to change what the hub says: the cast reacts to what the player brought back, what they lost, and who they helped along the way.",
-    "Kept the handoff short. The hub sets intent in a few lines and the run carries it from there.",
-    "Worked alongside systems, level and audio to keep the content ambitious in intent and realistic in scope.",
+    "Built missions that begin with an NPC's problem and resolve inside the extraction loop.",
+    "Used mission state to change what the hub says: the cast reacts to what the player brought back, what they lost and who they helped.",
+    "Kept the handoff short. The hub sets the intent in a few lines and the run carries it from there.",
+    "Worked with systems, level design and audio to keep the scope realistic.",
 ]
 
-impacto_titulo = "Result"
+impacto_titulo = "Design goal"
 impacto_texto = """
-The loop closes: the hub gives the run a reason, and the run gives the hub
-something new to say. *Downtime became part of the pacing* instead of a pause in
-it, which is exactly what an extraction game needs between the moments of risk.
+The hub gives the run a reason, and the run gives the hub something new to say.
+*Downtime becomes part of the pacing* instead of a pause in it.
 """

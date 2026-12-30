@@ -208,7 +208,7 @@ class Navbar {
                             <span class="level-badge">${userStats.level}</span>
                             <span class="xp-value">${userStats.xp}/${xpNeeded}</span>
                         </div>
-                        <button class="nav-toggle" id="navToggle" aria-label="Abrir menú"
+                        <button class="nav-toggle" id="navToggle" aria-label="Open menu"
                                 aria-expanded="false" aria-controls="navSheet">
                             <i class="fas fa-bars"></i>
                         </button>
@@ -249,10 +249,10 @@ class Navbar {
 
         const isHome = currentPage === 'index.html';
         const sheetHTML = `
-            <div class="nav-sheet" id="navSheet" role="dialog" aria-modal="true" aria-label="Menú" hidden>
+            <div class="nav-sheet" id="navSheet" role="dialog" aria-modal="true" aria-label="Menu" hidden>
                 <div class="sheet-top">
                     <span class="nav-brand">Dylan Piserchia</span>
-                    <button class="sheet-close" id="sheetClose" aria-label="Cerrar menú">&times;</button>
+                    <button class="sheet-close" id="sheetClose" aria-label="Close menu">&times;</button>
                 </div>
 
                 <div class="sheet-links">
@@ -262,7 +262,7 @@ class Navbar {
                 </div>
 
                 ${proyectos ? `<div class="sheet-section">
-                    <div class="sheet-label">Proyectos</div>
+                    <div class="sheet-label">Projects</div>
                     ${proyectos}
                 </div>` : ''}
 
@@ -270,7 +270,7 @@ class Navbar {
                     <span class="level-badge">${userStats.level}</span>
                     <div class="sheet-level-meta">
                         <div class="sheet-level-top">
-                            <span>Nivel <span class="sheet-level-n">${userStats.level}</span></span>
+                            <span>Level <span class="sheet-level-n">${userStats.level}</span></span>
                             <span><span class="xp-value">${userStats.xp}/${xpNeeded}</span> XP</span>
                         </div>
                         <div class="xp-bar"><div class="xp-fill" style="width: ${pct}%"></div></div>

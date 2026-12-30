@@ -49,7 +49,7 @@ css/
   page.css                    Base de las páginas internas (tema + contenedor 1600px)
   project.css                 Hero, secciones, galerías, carousel y lightbox
   home.css / about.css        Lo específico de esas dos páginas
-  star-trek.css               Un único ajuste de esa página (padding del footer)
+  star-trek.css               Ajustes de esa página (footer y capturas de achievements)
   mobile.css                  Todo lo específico del celular. Se carga última.
 js/
   analytics.js                Google Analytics (el ID vive acá y en ningún otro lado)

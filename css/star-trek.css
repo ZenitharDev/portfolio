@@ -5,3 +5,7 @@
    =========================== */
 
 footer { border-top: 1px solid var(--border-color); padding: 4rem; text-align: center; color: var(--text-muted); font-size: 0.9rem; }
+
+/* Las capturas de achievements son muy anchas: al recortarlas, conservar
+   el lado izquierdo, que es donde estan el icono y el nombre. */
+.gallery-item img[src*="STI_Achievements"] { object-position: left center; }

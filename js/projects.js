@@ -8,7 +8,7 @@
 
 window.PORTFOLIO_PROJECTS = [
     {
-        titulo: 'AAA Unnanounced Extraction Game',
+        titulo: 'AAA Unannounced Extraction Game',
         categoria: 'Extraction • AAA',
         archivo: 'aaa-extraction-game.html',
         imagen: 'aaa-extraction-city.webp'

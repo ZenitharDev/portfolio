@@ -130,11 +130,16 @@
 
 @media (max-width: 1024px) {
     .profile-card {
-        grid-template-columns: 1fr;
+        grid-template-columns: 200px 1fr;
         gap: 2rem;
     }
 
     .skills-grid {
         grid-template-columns: repeat(2, 1fr);
     }
+}
+
+/* Recien en el celular la foto pasa arriba del texto (mobile.css la achica) */
+@media (max-width: 768px) {
+    .profile-card { grid-template-columns: 1fr; }
 }
