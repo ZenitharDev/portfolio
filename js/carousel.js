@@ -70,6 +70,31 @@
         apply(container, parseInt(container.dataset.currentSlide || '0', 10) + direction);
     };
 
+    /* Al llegar con Tab a una imagen fuera de vista, mover la fila hasta ella.
+       El navegador intenta scrollear el contenedor por su cuenta: se lo
+       deshace, porque la posicion la maneja el transform. */
+    document.addEventListener('focusin', (e) => {
+        if (isMobile()) return;
+        const item = e.target.closest('.carousel-track .gallery-item');
+        if (!item) return;
+        const container = item.closest('.carousel-container');
+        const m = metrics(container);
+        if (!m) return;
+
+        const i = [...m.items].indexOf(item);
+        const inView = m.items.length - m.maxSlide;
+        const slide = parseInt(container.dataset.currentSlide || '0', 10);
+        if (i < slide) apply(container, i);
+        else if (i >= slide + inView) apply(container, i - inView + 1);
+
+        // El scroll del navegador llega despues del evento de foco
+        requestAnimationFrame(() => {
+            container.scrollLeft = 0;
+            const viewport = container.querySelector('.carousel-viewport');
+            if (viewport) viewport.scrollLeft = 0;
+        });
+    });
+
     /* ---------- mobile: puntitos ---------- */
 
     function swipeRows() {

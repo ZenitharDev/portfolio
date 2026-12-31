@@ -105,7 +105,7 @@ def bloque_carousel(imgs):
     cuerpo = "\n".join(bloque_imagen(i, 24) for i in imgs)
     return (
         '            <div class="carousel-container">\n'
-        '                <button type="button" class="carousel-btn prev" aria-label="Imagen anterior" onclick="slideCarousel(-1, event)">\n'
+        '                <button type="button" class="carousel-btn prev" aria-label="Previous image" onclick="slideCarousel(-1, event)">\n'
         '                    <i class="fas fa-chevron-left"></i>\n'
         '                </button>\n'
         '\n'
@@ -115,7 +115,7 @@ def bloque_carousel(imgs):
         '                    </div>\n'
         '                </div>\n'
         '\n'
-        '                <button type="button" class="carousel-btn next" aria-label="Imagen siguiente" onclick="slideCarousel(1, event)">\n'
+        '                <button type="button" class="carousel-btn next" aria-label="Next image" onclick="slideCarousel(1, event)">\n'
         '                    <i class="fas fa-chevron-right"></i>\n'
         '                </button>\n'
         '            </div>' % cuerpo
@@ -331,9 +331,9 @@ PIE = """
 
     <!-- LIGHTBOX -->
     <div id="lightbox" class="lightbox" onclick="closeLightbox(event)">
-        <button type="button" class="close-btn" aria-label="Cerrar" onclick="closeLightbox(event)">&times;</button>
+        <button type="button" class="close-btn" aria-label="Close" onclick="closeLightbox(event)">&times;</button>
 
-        <button type="button" class="nav-btn prev" aria-label="Imagen anterior" onclick="changeImage(-1, event)">
+        <button type="button" class="nav-btn prev" aria-label="Previous image" onclick="changeImage(-1, event)">
             <i class="fas fa-chevron-left"></i>
         </button>
 
@@ -343,7 +343,7 @@ PIE = """
                 allow="autoplay; encrypted-media" allowfullscreen></iframe>
         </div>
 
-        <button type="button" class="nav-btn next" aria-label="Imagen siguiente" onclick="changeImage(1, event)">
+        <button type="button" class="nav-btn next" aria-label="Next image" onclick="changeImage(1, event)">
             <i class="fas fa-chevron-right"></i>
         </button>
     </div>
@@ -410,7 +410,7 @@ def render_pagina(slug, d):
     if d.get("indice"):
         partes.append(
             '    <!-- Volver al indice -->\n'
-            '    <button class="back-to-index" aria-label="Volver al índice"\n'
+            '    <button class="back-to-index" aria-label="Back to index"\n'
             "        onclick=\"document.querySelector('.systems-index').scrollIntoView({behavior: 'smooth'})\">\n"
             '        <i class="fas fa-th"></i>\n'
             "    </button>\n"

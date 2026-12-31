@@ -4,20 +4,20 @@ titulo = "Star Trek: Infinite"
 categoria = "AAA • Grand Strategy"
 portada = "STI_img1.webp"
 resumen = """
-Contributed to the development of systemic mechanics and narrative implementation to materialize the vast Star Trek lore into a Grand Strategy experience.
+Owned the Mission Tree, a core system of this grand strategy game, and contributed to balance and narrative design. Winner of Best Narrative at the EVA Awards 2024.
 """
 tags = ["Systems", "Narrative", "Content Design"]
 orden = 1
 css_extra = ["star-trek"]
 
 [hero]
-tag = "Grand Strategy | Paradox Interactive"
+tag = "Nimble Giant | Paradox Interactive"
 titulo = "Star Trek: Infinite"
 descripcion = """
-Contributed to the development of systemic mechanics and narrative implementation to materialize the vast Star Trek lore into a Grand Strategy experience.
+Owned the Mission Tree, a core system of this grand strategy game, and contributed to balance and narrative design. Winner of Best Narrative at the EVA Awards 2024.
 """
 imagen = "STI_img1.webp"
-alt = "Star Trek: Infinite Main Visual"
+alt = "Star Trek: Infinite key art, with the game logo over a space station"
 
 [[boton]]
 texto = "View on Steam"
@@ -26,43 +26,43 @@ icono = "fab fa-steam"
 primario = true
 
 [[boton]]
-texto = "Best Narrative 2024"
+texto = "Winner: Best Narrative, EVA 2024"
 url = "https://play.expoeva.com/eva-awards-2024"
 icono = "fas fa-trophy"
 
 [panel]
-titulo = "Design Dashboard"
+titulo = "What I Owned"
 intro = """
-My core focus was translating complex Star Trek canon into *engaging system design, branching mission trees, and achievement structures*.
+I turned Star Trek canon into *branching mission trees, narrative events and achievements* that work as grand strategy systems.
 """
 
 [[panel.item]]
-fuerte = "Mission System Architecture"
-texto = "A deep branching tree system that anchors the narrative progression."
+fuerte = "Mission Tree"
+texto = "System owner. The branching structure that drives each empire's story and goals."
 
 [[panel.item]]
-fuerte = "Canon-to-Game Translation"
-texto = "Transforming iconic lore moments into empire-wide mechanics."
+fuerte = "Achievements"
+texto = "Designed and documented the complete list, including its unlock logic."
 
 [[panel.item]]
-fuerte = "System Ownership"
-texto = "End-to-end design for achievement and narrative event pipelines."
+fuerte = "Also contributed to"
+texto = "Narrative events, balance and the team's documentation workflows."
 
 [[seccion]]
 titulo = "Mission Tree Design"
 intro = """
-The *Mission Tree* serves as the backbone of both narrative and strategic progression. I designed and documented this system to translate complex lore into clear, engaging objectives for each faction.
+The *Mission Tree* is the backbone of both the story and the strategy. I owned its design and documentation, turning dense lore into clear objectives for each empire.
 """
-columna_titulo = "Design Scope"
+columna_titulo = "What I did"
 lista = [
-    "Structured unique trees for Federation, Klingon, Romulan, and Cardassian empires.",
-    "Created branching logic responding to diplomatic player decisions.",
-    "Translated Star Trek canon into engaging gameplay milestones.",
-    "Defined reward structures and empire modifiers to maintain gameplay pacing.",
+    "Structured a unique tree for each playable empire: Federation, Klingon, Romulan and Cardassian.",
+    "Created branches that respond to the player's diplomatic decisions.",
+    "Turned key moments of Star Trek canon into gameplay milestones.",
+    "Defined rewards and empire modifiers to keep the pacing steady.",
 ]
-impacto_titulo = "Impact on Gameplay"
+impacto_titulo = "Why it matters"
 impacto_texto = """
-This system provides a narrative structure to the Grand Strategy genre, ensuring players have clear goals integrated within the Star Trek universe.
+Grand strategy games can leave players without a clear next step. The tree always offers *a goal that makes sense for their empire*, and the canon gives them a reason to pursue it.
 """
 
 [[seccion.galeria]]
@@ -84,17 +84,17 @@ caption = "Mission Detail"
 [[seccion]]
 titulo = "Narrative Events"
 intro = """
-*Narrative Events* inject dynamism and drama into the strategy. I contributed to the creation of both systemic and scripted events that challenge the player with consequential decisions.
+*Narrative Events* interrupt the player's plans with a decision. I contributed to both systemic and scripted events.
 """
-columna_titulo = "Key Focus Areas"
+columna_titulo = "What I did"
 lista = [
-    "Designed branching dialogue windows with long-term consequences.",
-    "Adapted iconic lore moments like the Romulan supernova into interactive crises.",
-    "Developed triggers for deep-space exploration storytelling.",
+    "Designed branching event windows with long-term consequences.",
+    "Adapted the Romulan supernova into an interactive crisis that unfolds over several events.",
+    "Developed the triggers for stories found through deep-space exploration.",
 ]
 impacto_titulo = "Designing Consequences"
 impacto_texto = """
-Each event was designed for narrative value and systemic impact, fostering high replayability through meaningful choices.
+Every event had to do two jobs: tell a piece of the story and *change the state of the empire*. If a choice had no cost, it was not a choice.
 """
 
 [[seccion.carousel]]
@@ -125,15 +125,25 @@ caption = "Supernova Post Event"
 [[seccion]]
 titulo = "Achievement System"
 intro = """
-I designed the full *Achievement* ecosystem to reward player mastery and motivate exploration of every facet of the game, from introductory steps to complex veteran feats.
+I designed the full *Achievement* list, from the first steps of a new player to feats for veterans.
 """
-columna_titulo = "Design Principles"
+columna_titulo = "What I did"
 lista = [
-    "Owned documentation and logic for the complete achievement list.",
-    "Structured tiers: Progression, Strategy, and Lore Mastery.",
-    "Collaborated with tech teams for reliable state-based triggers.",
+    "Owned the documentation and logic of the complete list.",
+    "Structured it in three tiers: Progression, Strategy and Lore Mastery.",
+    "Worked with the tech team on reliable, state-based triggers.",
 ]
-impacto_titulo = "Engagement Strategy"
+impacto_titulo = "Design goal"
 impacto_texto = """
-Achievements serve as an implicit guide, encouraging players to try risky playstyles, extending the game's lifespan.
+Achievements work as an *implicit guide*. They point players at empires, systems and risky strategies they might not try on their own.
 """
+
+[[seccion.galeria]]
+archivo = "STI_Achievements_01.webp"
+alt = "Steam achievement list, including More Than We Are, Cardplayer and Resistance Is Never Futile"
+caption = "Mission Tree and Faction Achievements"
+
+[[seccion.galeria]]
+archivo = "STI_Achievements_02.webp"
+alt = "Steam achievement list, including Vorta Vor? Is That You?, Bajor No More and Bar Fight!"
+caption = "Strategy and Lore Achievements"

@@ -22,7 +22,7 @@ class Footer {
                         </a>
                     </div>
                     <div class="footer-actions">
-                        <button id="resetLevelBtn" class="btn-reset-level" title="Reiniciar el progreso del nivel">
+                        <button id="resetLevelBtn" class="btn-reset-level" title="Reset your level progress">
                             <i class="fas fa-redo"></i> Reset Level
                         </button>
                     </div>

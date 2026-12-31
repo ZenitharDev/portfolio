@@ -18,7 +18,10 @@
 
     const GROUP_SELECTORS = ['.section-gallery', '.carousel-track', '.hero-media-wrapper'];
 
+    const TRIGGERS = '.gallery-item[onclick], .hero-image[onclick]';
+
     let images = [];
+    let opener = null; // lo que tenia el foco al abrir, para devolverselo al cerrar
     let index = 0;
 
     const el = (id) => document.getElementById(id);
@@ -66,7 +69,10 @@
         images = group ? Array.from(group.querySelectorAll('img')) : [imgElement];
         index = Math.max(0, images.indexOf(imgElement));
         render();
+        opener = document.activeElement;
         box().classList.add('show');
+        const close = box().querySelector('.close-btn');
+        if (close) close.focus();
         document.body.style.overflow = 'hidden';
     };
 
@@ -93,7 +99,27 @@
         const video = el('lightbox-video');
         if (video) video.src = '';
         document.body.style.overflow = '';
+        if (opener) opener.focus({ preventScroll: true });
+        opener = null;
     };
+
+    // Las imagenes son <div>: asi tambien se llega con Tab y se abren con
+    // Enter o espacio, como cualquier boton.
+    document.addEventListener('DOMContentLoaded', () => {
+        document.querySelectorAll(TRIGGERS).forEach(item => {
+            const img = item.querySelector('img');
+            if (!img) return;
+            const verb = img.dataset.video ? 'Play video: ' : 'View image: ';
+            item.tabIndex = 0;
+            item.setAttribute('role', 'button');
+            item.setAttribute('aria-label', verb + img.alt);
+            item.addEventListener('keydown', (e) => {
+                if (e.key !== 'Enter' && e.key !== ' ') return;
+                e.preventDefault();
+                window.openLightbox(img);
+            });
+        });
+    });
 
     document.addEventListener('keydown', (e) => {
         const lightbox = box();
